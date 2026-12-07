@@ -6,7 +6,7 @@ from pymongo import MongoClient
 from gridfs import GridFSBucket
 from bson import ObjectId
 import os
- // comment line for git
+ # comment line for git
 app = Flask(__name__)
 CORS(app)
  
